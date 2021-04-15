@@ -1,9 +1,10 @@
-This guide assumes you are running a unix environment.
+Though the guide can be executed by Windows users too, it assumes you are running on a unix environment. 
 
 # Software dependencies
 The following software is required to get the application up and running:
 - Git
 - Docker (v17+)
+- Curl, unzip utilities
 
 # Service dependencies
 In order to execute S&C, you will need the following services running on your system:
