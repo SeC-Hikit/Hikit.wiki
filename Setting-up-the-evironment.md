@@ -43,4 +43,3 @@ git clone https://github.com/loreV/SeC-Frontend
 ## The Frontend
 - In order for the frontend to run, the service must be first up and running
 - To execute the frontend, follow the README.md file in the SeC-Frontend folder
-
