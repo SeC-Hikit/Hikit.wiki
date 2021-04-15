@@ -22,7 +22,9 @@ docker run -d --name local_mongo -p 27017:27017 mongo
 mkdir data && cd data && curl http://www.sentieriecartografia.it/wp-content/uploads/2021/02/srtm_39_04.zip --output srtm_39_04.zip 
 ```
 (Alternatively, if Curl is not available, download SRTM_39_04.zip manually in ./data folder)
-- Then run the docker container while including the dataset:
+Then unzip the package:
+```unzip srtm_39_04.zip```
+- Finally run the docker container while including the dataset:
 ```
 docker run -t -i -v $(pwd)/data:/code/data -p 8080:8080  openelevation/open-elevation
 ```
