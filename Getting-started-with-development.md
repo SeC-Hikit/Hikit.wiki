@@ -23,8 +23,10 @@ mkdir data && cd data && curl http://www.sentieriecartografia.it/wp-content/uplo
 ```
 (Alternatively, if Curl is not available, download SRTM_39_04.zip manually in ./data folder)
 Then unzip the package:
-```unzip srtm_39_04.zip```
-- Finally run the docker container while including the dataset:
+```
+unzip srtm_39_04.zip
+```
+- Finally, run the docker container while including the dataset:
 ```
 docker run -t -i -v $(pwd)/data:/code/data -p 8080:8080  openelevation/open-elevation
 ```
