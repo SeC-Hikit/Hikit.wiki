@@ -19,7 +19,7 @@ In order to execute S&C, you will need the following services running on your sy
 - OpenElevation
 
 ## Preparing your dependencies using docker environment
-The maintained approach is to use the provided `docker-compose` file, included in the `SeC` repository, alternatively you can run all containers by yourself.
+The maintained approach is to use the provided `docker-compose` file, included in the `SeC` repository. Alternatively you can run all containers by yourself.
 ### Method 1: Docker-compose
 ```
 cd SeC/docker
