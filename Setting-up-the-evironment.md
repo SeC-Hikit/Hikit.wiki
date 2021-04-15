@@ -19,14 +19,14 @@ In order to execute S&C, you will need the following services running on your sy
 - OpenElevation
 
 ## Preparing your dependencies using docker environment
-### Docker-compose
-The maintained approach is to use the provided `docker-compose` file, included in the `SeC` repository:
+The maintained approach is to use the provided `docker-compose` file, included in the `SeC` repository, alternatively you can run all containers by yourself.
+### Method 1: Docker-compose
 ```
 cd SeC/docker
 sh rset_download.sh
 docker compose-up
 ```
-### Running docker commands
+### Method 2: Docker commands
 Run the following commands to get the images up and running:
 #### Mongo
 ```
