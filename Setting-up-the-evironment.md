@@ -6,18 +6,33 @@ The following software is required to get the application up and running:
 - Docker (v17+)
 - Curl, unzip utilities
 
+# Get the S&C code
+- Clone the two repositories
+```
+git clone https://github.com/loreV/SeC
+git clone https://github.com/loreV/SeC-Frontend
+```
+
 # Service dependencies
 In order to execute S&C, you will need the following services running on your system:
 - MongoDB (v4+)
 - OpenElevation
 
-## Preparing your docker environment
+## Preparing your dependencies using docker environment
+### Docker-compose
+The maintained approach is to use the provided `docker-compose` file, included in the `SeC` repository:
+```
+cd SeC/docker
+sh rset_download.sh
+docker compose-up
+```
+### Running docker commands
 Run the following commands to get the images up and running:
-### Mongo
+#### Mongo
 ```
 docker run -d --name local_mongo -p 27017:27017 mongo
 ```
-### OpenElevation
+#### OpenElevation
 - First, download the SRTM250m dataset in a new data folder:
 ```
 mkdir data && cd data && curl http://www.sentieriecartografia.it/wp-content/uploads/2021/02/srtm_39_04.zip --output srtm_39_04.zip 
@@ -30,12 +45,6 @@ unzip srtm_39_04.zip
 - Finally, run the docker container while including the dataset:
 ```
 docker run -t -i -v $(pwd)/data:/code/data -p 8080:8080  openelevation/open-elevation
-```
-# Get the S&C code
-- Clone the two repositories
-```
-git clone https://github.com/loreV/SeC
-git clone https://github.com/loreV/SeC-Frontend
 ```
 ## The service
 - As for SeC service, modify the app.properties to fit your system requirements, then follow the README.md file.
