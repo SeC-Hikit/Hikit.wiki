@@ -26,6 +26,7 @@ cd SeC/docker
 sh rset_download.sh
 docker compose-up
 ```
+All dependencies shall be now up and running.
 ### Method 2: Docker commands
 Run the following commands to get the images up and running:
 #### Mongo
@@ -46,6 +47,11 @@ unzip srtm_39_04.zip
 ```
 docker run -t -i -v $(pwd)/data:/code/data -p 8080:8080  openelevation/open-elevation
 ```
+All dependencies shall be now up and running.
+
+# Run
+Now that the dependencies are up and running, you are ready to compile and launch the S&C components.
+
 ## The service
 - As for SeC service, modify the app.properties to fit your system requirements, then follow the README.md file.
 
