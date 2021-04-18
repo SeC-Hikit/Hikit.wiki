@@ -24,7 +24,7 @@ The maintained approach is to use the provided `docker-compose` file, included i
 ```
 cd SeC/docker
 sh rset_download.sh
-docker compose-up
+docker-compose up
 ```
 All dependencies shall be now up and running.
 ### Method 2: Docker commands
