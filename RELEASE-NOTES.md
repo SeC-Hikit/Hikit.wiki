@@ -16,6 +16,17 @@
 - Automatic detection and connection of trails via "crossways"
 - Trail data import 
 - Support to geolocation functionalities
-  - Find by coordinate + radius
+  - Find by coordinates + radius
   - Intersection point discovery with any other 2d line
+- Find functionalities
+  - By ID
+  - By related place
   
+### Places
+- Place model
+  - General meta-data (name, description, type, tags ...)
+  - Keeping track of what trails are crossing the place
+- Support to geolocation by coordinates + radius
+- Find functionalities
+  - By ID
+  - By name or tags (alternative names)
