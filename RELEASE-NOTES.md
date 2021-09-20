@@ -22,6 +22,8 @@
 - Find functionalities
   - By ID
   - By related place
+- Advanced find options
+  - Three level of precision to provide less throughput and better performance (Ramer-Douglas-Peucker algorithm)
   
 ### Places
 - Place model
