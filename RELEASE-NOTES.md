@@ -2,9 +2,10 @@
 ## Features
 
 ### "Raw" Trails model
-- Support to "raw" trail singe+bulk .gpx format upload
-- "Raw" trail management (deletion)
+- Support to "Raw" trail singe+bulk .gpx format upload
+- Raw trail deletion
 - Data reading
+  - By ID
 
 ### Trails
 - Trail model 
