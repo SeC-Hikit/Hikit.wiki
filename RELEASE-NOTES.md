@@ -13,7 +13,7 @@
   - Hiking data (official eta, difficulty, ...)
   - MTB data (official eta, portage, feasibility ...)
   - Places records 
-- Automatic calculation of distance, positive elevation gain, negative elevation difference and ETA
+- Automatic calculation of distance, positive elevation gain, negative elevation difference and ETA (Tobler's hiking algorithm)
 - Automatic detection and connection of trails via "crossways"
 - Trail data import 
 - Support to geolocation functionalities
