@@ -1,13 +1,11 @@
 # v1.0 "Giovo"
 ## Features
-
 ### "Raw" Trails model
 - Support to "Raw" trail singe+bulk .gpx format upload
 - Raw trail deletion
 - Data reading
   - By Realm
   - By ID
-
 ### Trails
 - Trail model 
   - General data (description, trail code, ...)
@@ -25,8 +23,7 @@
   - By ID
   - By related place
 - Advanced find options
-  - Three level of precision to provide less throughput and better performance (Ramer-Douglas-Peucker algorithm)
-  
+  - Three level of precision to provide less throughput and better performance (Ramer-Douglas-Peucker algorithm) 
 ### Places
 - Place model
   - General meta-data (name, description, type, tags ...)
@@ -36,8 +33,6 @@
   - By Realm
   - By ID
   - By name or tags (alternative names)
-
-
 ### Reporting
 #### Issue Reporting
 - Reported Issue model
@@ -45,7 +40,6 @@
   - Contact data (email, telephone, ...)
 - Activation by email
 - Reported issue management (create/update/delete + upgrade to Accessibility Notification)
-
 #### Accessibility Notification
 - Accessibility Not. Model 
   - Issue Reporting data (General + Contact)
