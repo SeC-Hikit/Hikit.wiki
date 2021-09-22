@@ -1,4 +1,5 @@
 # v1.0 "Giovo"
+![](https://www.sentieriecartografia.it/wp-content/uploads/2021/09/giovo_lower.png)
 ## Features
 ### "Raw" Trails model
 - Support to "Raw" trail singe+bulk .gpx format upload
