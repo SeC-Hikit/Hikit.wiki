@@ -1,7 +1,7 @@
 # v1.0 "Giovo"
 ## Features
 ### "Raw" Trails model
-- Support to "Raw" trail singe+bulk .gpx format upload
+- Support to "Raw" trail single+bulk .gpx format upload
 - Raw trail deletion
 - Data reading
   - By Realm
