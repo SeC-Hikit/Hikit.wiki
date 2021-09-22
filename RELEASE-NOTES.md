@@ -48,7 +48,7 @@
 ### Maintenance
 - Maintenance model
   - General info (trailID, description, ...)
-  - Meeting info (place to meet at, contanct ...)
+  - Meeting info (place to meet at, contacts ...)
 - Finding functionalities:
   - By Id 
   - By maintenance planned in the past
