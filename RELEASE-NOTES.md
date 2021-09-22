@@ -36,7 +36,7 @@
 ### Reporting
 #### Issue Reporting
 - Reported Issue model
-  - General data (description, location, trail...)
+  - General data (trailID, description, location, ...)
   - Contact data (email, telephone, ...)
 - Activation by email
 - Reported issue management (create/update/delete + upgrade to Accessibility Notification)
@@ -45,5 +45,30 @@
   - Issue Reporting data (General + Contact)
   - Presented on trails during browsing
 - Acc. Not. Management (create/update/delete + Resolve)
-
-
+### Maintenance
+- Maintenance model
+  - General info (trailID, description, ...)
+  - Meeting info (place to meet at, contanct ...)
+- Finding functionalities:
+  - By Id 
+  - By maintenance planned in the past
+  - By maintenance planned in the future
+  - By trail ID and planned in the past
+### POI (Points of interest)
+- POI Model
+  - General info (name, tags, location, description, ...)
+  - Type Info (two types levels) 
+  - Trail relation
+  - Flexible tags
+- Finding functionalities:
+  - By ID
+  - By MACRO TYPE
+  - By Name or tags
+  - By trail ID
+### Image support
+- Image File upload (.jpeg, .png)
+- Connection to all other types
+- Management (creation/deletion)
+### Security
+- Added keycloak support
+- Added admin level
