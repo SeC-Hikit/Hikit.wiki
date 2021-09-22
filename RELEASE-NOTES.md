@@ -71,4 +71,5 @@
 - Management (creation/deletion)
 ### Security
 - Added keycloak support
+- Bound user changes to realm only
 - Added admin level
