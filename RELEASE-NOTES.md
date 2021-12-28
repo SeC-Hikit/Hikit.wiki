@@ -1,4 +1,4 @@
-# v1.1 "Giovo" 
+# v1.1
 ## Features
 - Improved image support
   - Added compression job to compress a batch of images 
