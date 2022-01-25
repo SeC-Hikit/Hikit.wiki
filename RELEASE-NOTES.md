@@ -1,3 +1,15 @@
+# v1.2
+## Features
+- Added thumbnails media generation 
+- Improved media compression for better network throughput
+- Added read Media Endpoint to gather/browse the created media
+- Added find trailPreview by trail Code endpoint
+- Added endpoint to expose elevation data
+
+## Bug Fixes
+- Changed exported geo files name to use `trailID` instead of `user given code` in order to prevent duplication
+- Fixed `Place` deserialization issues
+
 # v1.1
 ## Features
 - Improved image support
