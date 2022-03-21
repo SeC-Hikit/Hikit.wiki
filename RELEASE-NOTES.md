@@ -1,3 +1,23 @@
+# v1.3
+## Features
+- Added geopoint controller to calculate A-B Pythagorean distance
+- Added endpoint to link/unlink places to/from a trail
+- Improved performance on finding crossways
+- Added endpoint to get elevation data
+- Added realm filters to many endpoints
+- Upgraded to JDK 11
+
+
+## Bug Fixes
+- Fixed security configuration to work with no & auth mode
+- Changed trail import endpoint to accommodate a one call trail import
+- Fixed SecurityContext null on importing many .gpx files at once
+- Many data consistency fixes
+- Reinforced places creation validation
+- Solved .pdf data inconsistency bug
+- Fixed filtering and maintenance searches
+
+
 # v1.2
 ## Features
 - Added thumbnails media generation 
