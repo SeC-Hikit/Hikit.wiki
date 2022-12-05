@@ -1,3 +1,3 @@
-Welcome to the SeC wiki!
+Welcome to Hikit wiki!
 
-S&C is a featured, trail centered service, aiming to provide a scalable platform for trail management, maintenance and querying.
+Hikit is a featured, trail centered service, aiming to provide a scalable platform for trail management, maintenance and querying.
